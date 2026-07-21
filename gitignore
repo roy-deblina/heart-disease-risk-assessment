@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+.ipynb_checkpoints/
+
+# Streamlit runtime / generated logs — not source, don't commit
+app/assessments_log.csv
+assessments_log.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+
+# NOTE: models/lgb/ (the trained LightGBM + preprocessor artifact) is
+# intentionally NOT ignored here — it's small (~1.5MB) and the Streamlit
+# app depends on it directly, so it should be committed.
